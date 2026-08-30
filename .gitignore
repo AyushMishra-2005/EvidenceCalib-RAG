@@ -1,0 +1,111 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Project-generated storage
+# =========================
+storage/uploaded_pdfs/*
+storage/extracted_images/*
+storage/extracted_tables/*
+storage/text_chunks/*
+
+# Keep the folders in Git
+!storage/uploaded_pdfs/.gitkeep
+!storage/extracted_images/.gitkeep
+!storage/extracted_tables/.gitkeep
+!storage/text_chunks/.gitkeep
+
+# =========================
+# Downloaded / trained models
+# =========================
+models/embedding/*
+models/reranker/*
+models/verifier/*
+
+# Keep model directories
+!models/embedding/.gitkeep
+!models/reranker/.gitkeep
+!models/verifier/.gitkeep
+
+# =========================
+# Experiment outputs
+# =========================
+experiments/results/
+experiments/outputs/
+experiments/logs/
+
+# =========================
+# Python build files
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.vite/
+
+# =========================
+# Coverage / Testing
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# Benchmark datasets
+data/benchmarks/docvqa/
+data/benchmarks/_downloads/
+data/benchmarks/pubmedqa/
+data/benchmarks/scifact_open/

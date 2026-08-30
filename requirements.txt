@@ -1,0 +1,14 @@
+Flask
+datasets
+pinecone
+sentence-transformers
+python-dotenv
+tqdm
+pillow
+groq
+transformers
+scikit-learn
+torch
+flask_cors
+pypdf
+python-docx

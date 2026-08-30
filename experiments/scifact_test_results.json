@@ -1,0 +1,282 @@
+[
+    {
+        "id": 7,
+        "claim": "10-20% of people with severe mental disorder receive no treatment in low and middle income countries.",
+        "verdict": "CONTRADICT",
+        "answer": "Evidence shows 76–85% of severe cases in less‑developed countries received no treatment, far above 10–20%.",
+        "evidence_ids": [
+            "scifact_doc_6490571_sentence_7",
+            "scifact_doc_45548062_sentence_6"
+        ],
+        "confidence": 0.19207631936250882,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.9552067728595597,
+        "nli_support": 0.0015922535239951685,
+        "gpt_score": 0.0
+    },
+    {
+        "id": 8,
+        "claim": "25% of patients with melanoma and an objective response to PD-1 blockade will experience a progression in their melanoma.",
+        "verdict": "INSUFFICIENT",
+        "answer": "None of the provided evidence reports a 25% progression rate among melanoma patients who achieved an objective response to PD‑1 blockade.",
+        "evidence_ids": [],
+        "confidence": 0.2672783979498106,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.9541966131120616,
+        "nli_support": 0.0022139620421512515,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 16,
+        "claim": "50% of patients exposed to radiation have activated markers of myofibroblasts.",
+        "verdict": "INSUFFICIENT",
+        "answer": "None of the provided evidence gives a percentage of patients with activated myofibroblast markers after radiation exposure.",
+        "evidence_ids": [],
+        "confidence": 0.2051180471278049,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.6504157210141195,
+        "nli_support": 5.369680766307283e-05,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 23,
+        "claim": "8% of burn patients are admitted for hospitalization and further treatment after appearing at hospital emergency wards or outpatient clinics.",
+        "verdict": "INSUFFICIENT",
+        "answer": "No evidence provided supports or contradicts the claim.",
+        "evidence_ids": [],
+        "confidence": 0.20898396759538718,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.6674213358992847,
+        "nli_support": 0.0007687698700465261,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 29,
+        "claim": "A breast cancer patient's capacity to metabolize tamoxifen has no effect on treatment outcome.",
+        "verdict": "CONTRADICT",
+        "answer": "Evidence shows that CYP2D6 genetic variation, which determines tamoxifen metabolism, is linked to clinical outcomes, contradicting the claim that metabolism capacity has no effect.",
+        "evidence_ids": [
+            "scifact_doc_24341590_sentence_13"
+        ],
+        "confidence": 0.1021046463849651,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.5103293917468629,
+        "nli_support": 5.964313168078661e-05,
+        "gpt_score": 0.0
+    },
+    {
+        "id": 31,
+        "claim": "A country's Vaccine Alliance (GAVI) eligibility is associated with accelerated adoption of the Hub vaccine.",
+        "verdict": "SUPPORT",
+        "answer": "Evidence 1 shows that GAVI eligibility is linked to faster adoption of the Hib vaccine.",
+        "evidence_ids": [
+            "scifact_doc_12428497_sentence_8"
+        ],
+        "confidence": 0.6593738662862817,
+        "decision": "ANSWER",
+        "reranker_score": 0.9959896727659004,
+        "nli_support": 0.4771937411278486,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 33,
+        "claim": "A deficiency of folate decreases blood levels of homocysteine.",
+        "verdict": "CONTRADICT",
+        "answer": "The evidence shows that higher folate levels lower homocysteine, so a folate deficiency would raise, not lower, homocysteine.",
+        "evidence_ids": [
+            "scifact_doc_15615957_sentence_5",
+            "scifact_doc_16252863_sentence_2",
+            "scifact_doc_33409100_sentence_1",
+            "scifact_doc_11705328_sentence_4",
+            "scifact_doc_11705328_sentence_8"
+        ],
+        "confidence": 0.11247553051865518,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.4745245835951924,
+        "nli_support": 0.027031713537871836,
+        "gpt_score": 0.0
+    },
+    {
+        "id": 38,
+        "claim": "A deficiency of vitamin B6 increases blood levels of homocysteine.",
+        "verdict": "SUPPORT",
+        "answer": "Evidence indicates that vitamin B6 acts as a protective factor against elevated homocysteine, so a deficiency would raise its levels.",
+        "evidence_ids": [
+            "scifact_doc_16252863_sentence_2",
+            "scifact_doc_33409100_sentence_1"
+        ],
+        "confidence": 0.25882029736054235,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.5431703191194097,
+        "nli_support": 0.00028651313332375136,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 59,
+        "claim": "APOE4 expression in iPSC-derived neurons results in increased tau phosphorylation.",
+        "verdict": "SUPPORT",
+        "answer": "Evidence 1 shows that iPSC-derived neurons expressing ApoE4 had higher tau phosphorylation.",
+        "evidence_ids": [
+            "scifact_doc_4709641_sentence_1"
+        ],
+        "confidence": 0.8042048281754695,
+        "decision": "ANSWER",
+        "reranker_score": 0.9963842216750382,
+        "nli_support": 0.6998892059084028,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 65,
+        "claim": "AZT given with ribavirin alleviates anemia.",
+        "verdict": "INSUFFICIENT",
+        "answer": "None of the provided evidence discusses the effect of AZT combined with ribavirin on anemia.",
+        "evidence_ids": [],
+        "confidence": 0.17539337411670824,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.4913544888420202,
+        "nli_support": 0.003265348228160292,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 83,
+        "claim": "Adipocytes in major adipose depots descend from cells with a history of Pdgfra expression.",
+        "verdict": "ERROR",
+        "confidence": 0.0,
+        "decision": "ABSTAIN",
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m1a0sd7gedqbt46ck3swpxac` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6819, Requested 1317. Please try again in 1.02s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+        "id": 84,
+        "claim": "Adult tissue-resident macrophages are maintained independent of circulating monocytes.",
+        "verdict": "SUPPORT",
+        "answer": "The evidence shows that adult tissue-resident macrophages are established before birth and self-maintain in adulthood without monocyte replenishment, and that they are independently maintained from circulating monocytes.",
+        "evidence_ids": [
+            "scifact_doc_7521113_sentence_4",
+            "scifact_doc_12827098_sentence_5",
+            "scifact_doc_22406695_sentence_1"
+        ],
+        "confidence": 0.9271052037578861,
+        "decision": "ANSWER",
+        "reranker_score": 0.6533263439446886,
+        "nli_support": 0.9945229768753051,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 87,
+        "claim": "Adult tissue-resident macrophages possess a self-renewing capacity.",
+        "verdict": "SUPPORT",
+        "answer": "Evidence shows tissue-resident macrophages self-renew in adulthood.",
+        "evidence_ids": [
+            "scifact_doc_7521113_sentence_4",
+            "scifact_doc_2192419_sentence_7"
+        ],
+        "confidence": 0.9046069585440388,
+        "decision": "ANSWER",
+        "reranker_score": 0.633286460815783,
+        "nli_support": 0.9660764098167419,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 97,
+        "claim": "Alirocumab treatment increases apo(a) fractional clearance rate.",
+        "verdict": "SUPPORT",
+        "answer": "Evidence shows an increase in apo(a) fractional clearance rate during alirocumab treatment.",
+        "evidence_ids": [
+            "scifact_doc_6540064_sentence_16"
+        ],
+        "confidence": 0.9476113638846207,
+        "decision": "ANSWER",
+        "reranker_score": 0.9052066790899277,
+        "nli_support": 0.9485692739486694,
+        "gpt_score": 1.0
+    },
+    {
+        "id": 101,
+        "claim": "All phenotypes associated with reduced IIS require the gene daf-16.",
+        "verdict": "INSUFFICIENT",
+        "answer": "The evidence shows that many IIS‑reduced phenotypes (dauer, lifespan, fertility, viability) depend on daf‑16, but it does not demonstrate that every IIS‑associated phenotype requires daf‑16, nor does it rule out other factors such as DAF‑12.",
+        "evidence_ids": [
+            "scifact_doc_1576955_sentence_7",
+            "scifact_doc_1576955_sentence_3",
+            "scifact_doc_14864285_sentence_4",
+            "scifact_doc_14544564_sentence_4"
+        ],
+        "confidence": 0.26908626850586387,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.9628531209153707,
+        "nli_support": 0.0023317604965995995,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 102,
+        "claim": "All six cathelicidins are located on chromosome two.",
+        "verdict": "INSUFFICIENT",
+        "answer": "The provided evidence does not mention chromosome location for any cathelicidins.",
+        "evidence_ids": [],
+        "confidence": 0.18751151129377902,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.5623116410810362,
+        "nli_support": 7.566627318738027e-05,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 103,
+        "claim": "Allele and genotype frequencies of the rs4516035 and rs2298850 SNPs in Mexican populations are associated with region in Mexico.",
+        "verdict": "INSUFFICIENT",
+        "answer": "The provided evidence does not mention rs4516035 or rs2298850, so there is no support for the claim.",
+        "evidence_ids": [
+            "scifact_doc_27408104_sentence_3"
+        ],
+        "confidence": 0.1673801715135016,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.3908982350832784,
+        "nli_support": 0.021846960764378306,
+        "gpt_score": 0.5
+    },
+    {
+        "id": 107,
+        "claim": "Amitriptyline ineffective as a treatment for chronic tension-type headaches.",
+        "verdict": "CONTRADICT",
+        "answer": "The evidence shows amitriptyline is effective for chronic tension‑type headache.",
+        "evidence_ids": [
+            "scifact_doc_22995579_sentence_0",
+            "scifact_doc_23865182_sentence_0",
+            "scifact_doc_22995579_sentence_3"
+        ],
+        "confidence": 0.11800419139296647,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.5874280082410733,
+        "nli_support": 0.000797830376541242,
+        "gpt_score": 0.0
+    },
+    {
+        "id": 110,
+        "claim": "An N-formyl group on M3 molecules suppresss strong binding to the second position of the groove.",
+        "verdict": "CONTRADICT",
+        "answer": "Evidence 2 shows H2-M3 prefers N-formylated peptides, indicating stronger binding rather than suppression.",
+        "evidence_ids": [
+            "scifact_doc_16270577_sentence_0"
+        ],
+        "confidence": 0.15913273120633742,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.7877956742617276,
+        "nli_support": 0.0024209174676798283,
+        "gpt_score": 0.0
+    },
+    {
+        "id": 117,
+        "claim": "Antibiotic induced alterations in the gut microbiome increase resistance against Clostridium difficile",
+        "verdict": "CONTRADICT",
+        "answer": "Antibiotic treatment reduces colonization resistance and promotes C. difficile growth, opposing increased resistance.",
+        "evidence_ids": [
+            "scifact_doc_6372244_sentence_0",
+            "scifact_doc_6372244_sentence_1",
+            "scifact_doc_6372244_sentence_4"
+        ],
+        "confidence": 0.1158211901400552,
+        "decision": "ABSTAIN",
+        "reranker_score": 0.5744248429346303,
+        "nli_support": 0.0014403408509679138,
+        "gpt_score": 0.0
+    }
+]
