@@ -8,9 +8,12 @@ from groq import Groq
 load_dotenv()
 
 
-api_key = os.getenv("GROQ_API_KEY")
+api_key = os.getenv(
+    "GROQ_API_KEY"
+)
 
 if not api_key:
+
     raise ValueError(
         "GROQ_API_KEY not found in .env"
     )
@@ -24,15 +27,12 @@ client = Groq(
 MODEL = "openai/gpt-oss-20b"
 
 
-def generate_answer(claim, evidence):
-
-    """
-    Generate an evidence-grounded answer
-    using GPT-OSS 20B.
-    """
+def generate_answer(
+    claim,
+    evidence
+):
 
     evidence_text = ""
-
 
     for i, item in enumerate(
         evidence,
@@ -41,15 +41,12 @@ def generate_answer(claim, evidence):
 
         metadata = item["metadata"]
 
-        evidence_id = (
-            f"scifact_doc_"
-            f"{metadata['doc_id']}"
-            f"_sentence_"
-            f"{metadata['sentence_id']}"
+        evidence_id = item["id"]
+
+        text = metadata.get(
+            "text",
+            ""
         )
-
-        text = metadata["text"]
-
 
         evidence_text += (
             f"\n"
@@ -88,7 +85,7 @@ Return ONLY valid JSON in this format:
     "verdict": "SUPPORT",
     "answer": "Short explanation based only on the evidence.",
     "evidence_ids": [
-        "scifact_doc_4983_sentence_2"
+        "document_id_image_0"
     ]
 }}
 
@@ -105,6 +102,7 @@ INSUFFICIENT
         model=MODEL,
 
         messages=[
+
             {
                 "role": "system",
                 "content": (
@@ -112,10 +110,12 @@ INSUFFICIENT
                     "evidence-based assistant."
                 )
             },
+
             {
                 "role": "user",
                 "content": prompt
             }
+
         ],
 
         temperature=0,
@@ -126,12 +126,19 @@ INSUFFICIENT
     )
 
 
-    content = response.choices[0].message.content
+    content = (
+        response
+        .choices[0]
+        .message
+        .content
+    )
 
 
     try:
 
-        result = json.loads(content)
+        result = json.loads(
+            content
+        )
 
     except json.JSONDecodeError:
 
