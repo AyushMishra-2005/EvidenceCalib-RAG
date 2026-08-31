@@ -1,8 +1,11 @@
 from src.embeddings.embedder import Embedder
 from src.retrieval.pinecone_db import index
+from src.document.image_captioner import ImageCaptioner
 
 
 embedder = Embedder()
+
+image_captioner = ImageCaptioner()
 
 
 def index_multimodal_document(
@@ -56,6 +59,7 @@ def index_multimodal_document(
 
             })
 
+
     table_texts = [
 
         table["text"]
@@ -108,65 +112,60 @@ def index_multimodal_document(
             })
 
 
-    image_descriptions = []
-
     for image in images:
 
+        image_path = image["path"]
+
+        print(
+            f"Generating image description: "
+            f"{image_path}"
+        )
+
         description = (
-            f"Figure or image extracted "
-            f"from page {image['page']} "
-            f"of the document."
-        )
-
-        image_descriptions.append(
-            description
-        )
-
-    if image_descriptions:
-
-        image_embeddings = (
-            embedder.encode(
-                image_descriptions
+            image_captioner.generate_caption(
+                image_path
             )
         )
 
-        for i, embedding in enumerate(
-            image_embeddings
-        ):
+        image_embedding = (
+            embedder.encode(
+                [description]
+            )[0]
+        )
 
-            image = images[i]
+        vectors.append({
 
-            vectors.append({
+            "id":
+                f"{document_id}_image_"
+                f"{image['image_id']}",
 
-                "id":
-                    f"{document_id}_image_{i}",
+            "values":
+                image_embedding.tolist(),
 
-                "values":
-                    embedding.tolist(),
+            "metadata": {
 
-                "metadata": {
+                "document_id":
+                    document_id,
 
-                    "document_id":
-                        document_id,
+                "type":
+                    "image",
 
-                    "type":
-                        "image",
+                "image_id":
+                    image["image_id"],
 
-                    "image_id":
-                        image["image_id"],
+                "page":
+                    image["page"],
 
-                    "page":
-                        image["page"],
+                "image_path":
+                    image_path,
 
-                    "image_path":
-                        image["path"],
+                "text":
+                    description
 
-                    "text":
-                        image_descriptions[i]
+            }
 
-                }
+        })
 
-            })
 
     if vectors:
 
@@ -174,6 +173,7 @@ def index_multimodal_document(
             vectors=vectors,
             namespace=namespace
         )
+
 
     return {
 
