@@ -14,7 +14,7 @@ export const api = {
     }
     return res.json();
   },
-  
+
   analyzeClaim: async (documentId, claim) => {
     const res = await fetch(`${API_BASE}/documents/${documentId}/analyze`, {
       method: 'POST',
@@ -27,7 +27,7 @@ export const api = {
     }
     return res.json();
   },
-  
+
   getDocument: async (documentId) => {
     const res = await fetch(`${API_BASE}/documents/${documentId}`);
     if (!res.ok) {
@@ -36,7 +36,7 @@ export const api = {
     }
     return res.json();
   },
-  
+
   getHistory: async (documentId) => {
     const res = await fetch(`${API_BASE}/documents/${documentId}/history`);
     if (!res.ok) {
@@ -44,5 +44,18 @@ export const api = {
       throw new Error(error.error || 'Failed to fetch history');
     }
     return res.json();
+  },
+
+  getImageUrl: (imagePath) => {
+
+    if (!imagePath) return null;
+
+    const normalizedPath = imagePath.replace(/\\/g, '/');
+
+    const filename = normalizedPath.split('/').pop();
+
+    if (!filename) return null;
+
+    return `${API_BASE}/images/${filename}`;
   }
 };

@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
 
 import os
@@ -50,10 +50,14 @@ app = Flask(__name__)
 CORS(app)
 
 
-UPLOAD_FOLDER = (
-    "backend/uploads"
+BASE_DIR = os.path.dirname(
+    os.path.abspath(__file__)
 )
 
+UPLOAD_FOLDER = os.path.join(
+    BASE_DIR,
+    "uploads"
+)
 
 ALLOWED_EXTENSIONS = {
     "pdf",
@@ -864,6 +868,22 @@ def get_history(
             document_id
         ]
 
+    )
+    
+@app.route(
+    "/api/images/<filename>",
+    methods=["GET"]
+)
+def serve_image(filename):
+
+    image_folder = os.path.join(
+        UPLOAD_FOLDER,
+        "images"
+    )
+
+    return send_from_directory(
+        image_folder,
+        filename
     )
 
 
